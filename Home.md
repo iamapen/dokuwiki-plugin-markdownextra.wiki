@@ -10,3 +10,4 @@
 2. Install manually
     - enter the url `https://github.com/iamapen/dokuwiki-plugin-markdownextra/archive/master.zip`
     - press Install
+3. Enabling the plugin
